@@ -1,6 +1,6 @@
 {
   "name": "@thaz/typescript-config",
-  "version": "1.0.0-rc.2",
+  "version": "1.0.0-rc.3",
   "description": "TypeScript configuration for applications and libraries in the thaz collective namespace",
   "keywords": [
     "config",
@@ -45,8 +45,18 @@
   "peerDependencies": {
     "typescript": "^6.0.0 || ^7.0.0"
   },
-  "engines": {
-    "node": ">=24"
-  },
-  "packageManager": "pnpm@11.21.0"
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.4.1",
+      "onFail": "download"
+    },
+    "runtime": [
+      {
+        "name": "node",
+        "version": "24.21.0",
+        "onFail": "warn"
+      }
+    ]
+  }
 }
