@@ -1,6 +1,7 @@
 # https://pnpm.io/settings/dependency-resolution#blockexoticsubdeps
 blockExoticSubdeps: true
 
+# https://pnpm.io/catalogs#the-catalog-protocol-catalog
 catalog:
   typescript: 7.1.2
 
@@ -14,6 +15,7 @@ minimumReleaseAge: 1440
 # https://pnpm.io/settings/other#saveprefix - Save exact versions to package.json instead of broad ranges
 savePrefix: ''
 
+# https://pnpm.io/settings/dependency-resolution#minimumreleaseageexclude
 minimumReleaseAgeExclude:
   - '@typescript/typescript-aix-ppc64@7.1.2'
   - '@typescript/typescript-android-arm64@7.1.2'
