@@ -25,6 +25,8 @@ The purpose of this project is to have a common starting point for TypeScript co
             "@thaz/typescript-config/lib-dom.json", 
             // Include when application uses react
             "@thaz/typescript-config/react.json", 
+            // Include in workspace packages that export raw .ts source, and in the apps that bundle them
+            "@thaz/typescript-config/ts-extensions.json", 
             // Provides common paths in applications
             "@thaz/typescript-config/paths.json"
         ], 

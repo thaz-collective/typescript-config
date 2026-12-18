@@ -27,6 +27,7 @@
     "./lib-dom-temporal.json": "./configs/lib-dom-temporal.json",
     "./paths.json": "./configs/paths.json",
     "./react.json": "./configs/react.json",
+    "./ts-extensions.json": "./configs/ts-extensions.json",
     "./package.json": "./package.json"
   },
   "publishConfig": {
@@ -48,13 +49,13 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.4.1",
+      "version": "12.29.0",
       "onFail": "download"
     },
     "runtime": [
       {
         "name": "node",
-        "version": "24.21.0",
+        "version": "26.15.0",
         "onFail": "warn"
       }
     ]
